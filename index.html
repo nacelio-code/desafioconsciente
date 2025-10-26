@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio Consciente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Desafio Consciente</h1>
+        <p>Gamifique sua vida. Conquiste hábitos saudáveis e sustentáveis!</p>
+    </header>
+
+    <main>
+        <div id="painel-status">
+            <p>Pontuação Total: <span id="pontuacao">0</span></p>
+            <p>Conquistas: <span id="conquistas">0</span></p>
+        </div>
+
+        <section id="desafio-diario">
+            <h2>Seu Desafio de Hoje:</h2>
+            <div id="card-desafio">
+                <p id="titulo-desafio">Carregando Desafio...</p>
+                <button id="btn-concluir" onclick="concluirDesafio()" disabled>Concluir e Ganhar 10 Pontos</button>
+            </div>
+        </section>
+
+        <section id="log-conquistas">
+            <h2>Suas Conquistas Desbloqueadas</h2>
+            <ul id="lista-conquistas">
+                </ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

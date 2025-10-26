@@ -1,0 +1,94 @@
+body {
+    font-family: sans-serif;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin: 0;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+main {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+#painel-status {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    display: flex; /* Usa flexbox para status */
+    justify-content: space-around;
+    font-size: 1em;
+}
+
+#card-desafio {
+    background-color: #ff9800;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    margin-bottom: 30px;
+}
+
+#card-desafio button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%; /* Ocupa largura total no mobile */
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 50px;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+#card-desafio button:hover:not(:disabled) {
+    background-color: #1e7e34;
+}
+
+#card-desafio button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+#log-conquistas {
+    background-color: rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+#lista-conquistas {
+    list-style: none;
+    padding: 0;
+}
+
+#lista-conquistas li {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #333;
+    margin: 5px 0;
+    padding: 8px;
+    border-radius: 4px;
+    font-size: 0.9em; /* Ajuste para mobile */
+}
+
+/* Media Query para telas maiores */
+@media (min-width: 600px) {
+    #painel-status {
+        font-size: 1.2em;
+        padding: 15px;
+    }
+    #card-desafio button {
+        width: auto; /* Volta ao tamanho natural no desktop */
+        padding: 12px 25px;
+    }
+    #lista-conquistas li {
+        font-size: 1em;
+    }
+}
